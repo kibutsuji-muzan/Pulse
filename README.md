@@ -1,6 +1,39 @@
-# Pulse 20.10 · Nothing OS edition
+<p align="center">
+  <img src="assets/banner.png" alt="Pulse 20.10 — The camera-locked Dynamic Island for Android" width="100%" />
+</p>
 
-Android 11+ · in.ank3r.pulse · build 2010 · Independent test build
+<h1 align="center">Pulse 20.10 · Nothing OS edition</h1>
+
+<p align="center">
+  Android 11+ · <code>in.ank3r.pulse</code> · build 2010 · 100% offline · Independent test build
+</p>
+
+<p align="center">
+  <a href="assets/pulse-launch.mp4">
+    <img src="assets/pulse-preview.gif" alt="Pulse 20.10 launch video preview" width="88%" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Click the preview above to watch the full 1080p launch video with audio (<a href="assets/pulse-launch.mp4"><code>pulse-launch.mp4</code></a> · 20s · 3.4 MB)</sub>
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/onboarding.png" alt="Onboarding — Lives on your cutout" width="220" /><br /><sub><strong>Cutout hero</strong></sub></td>
+    <td align="center"><img src="assets/screenshots/home.png" alt="Home screen" width="220" /><br /><sub><strong>Home &amp; Pip</strong></sub></td>
+    <td align="center"><img src="assets/screenshots/music.png" alt="Music card" width="220" /><br /><sub><strong>Music &amp; seek</strong></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/transfer.png" alt="Transfer card" width="220" /><br /><sub><strong>Segmented transfers</strong></sub></td>
+    <td align="center"><img src="assets/screenshots/glyph.png" alt="Glyph patterns" width="220" /><br /><sub><strong>Glyph patterns</strong></sub></td>
+    <td align="center"><img src="assets/screenshots/tools.png" alt="Tools sheet" width="220" /><br /><sub><strong>Tools &amp; Pocket</strong></sub></td>
+  </tr>
+</table>
+
+---
 
 ## Compact controls in 20.10
 
